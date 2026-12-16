@@ -11,3 +11,12 @@ class Solution:
                 print(num, end= " ")
                 num += 1
             print()
+#-----------------------------------------
+class Solution:
+    def pattern13(self, n: int) -> None:
+        num = 1
+        for i in range(1, n+1):
+            for j in range(i):
+                print(num, end=' ')
+                num += 1
+            print()
