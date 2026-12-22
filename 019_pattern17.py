@@ -13,4 +13,18 @@ class Solution:
             #     print("-", end = '')
             print()
 
+
+#----------------------------------------------
+class Solution:
+    def pattern17(self, n: int) -> None:
+            for i in range(n):
+                for j in range(n-i-1):
+                    print(" ",end='')
+                for k in range(65,65+i+1):
+                    print(chr(k),end = '')
+                for j in range(65+i-1,64,-1):
+                    print(chr(j),end = "")
+                print()
+    
+
     
