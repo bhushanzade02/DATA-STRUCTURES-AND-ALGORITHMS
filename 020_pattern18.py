@@ -19,3 +19,12 @@ class Solution:
 #     for j in range(n-i-1,n):
 #         print(alpha[j] , end = ' ')
 #     print()
+
+# --------------------------------------------------
+class Solution:
+    def pattern18(self, n: int) -> None:
+        for i in range(n):
+            for j in range(65+n-1-i,65+n):
+                print(chr(j),end = ' ')
+                # print("value of j :",j ,end = "\n")
+            print()
